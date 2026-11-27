@@ -1,0 +1,10 @@
+User Query
+     ↓
+Category Detection
+     ↓
+Search FAQ
+     ↓
+Answer Found?
+     ↓
+Yes → Show Answer
+No → Escalate To IT Support
